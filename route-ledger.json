@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:20:21+00:00",
+  "generated_at": "2026-11-29T19:52:34+00:00",
   "ledger_version": 1,
   "routes": [
     {
@@ -687,7 +687,7 @@
       "merchant_app_id": "other",
       "source_chain_id": "56",
       "source_token": "USDC",
-      "supported": true
+      "supported": false
     },
     {
       "amount_bucket": "gte1000",
@@ -747,9 +747,12 @@
     },
     {
       "amount_bucket": "50to200",
+      "last_completed_week": "2026-W48",
       "merchant_app_id": "other",
+      "recommended": false,
       "source_chain_id": "8453",
       "source_token": "EURC",
+      "success_rate_bucket": ">=95%",
       "supported": true
     },
     {
