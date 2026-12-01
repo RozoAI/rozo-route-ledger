@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:20:17+00:00",
+  "generated_at": "2026-12-01T01:20:16+00:00",
   "ledger_version": 1,
   "routes": [
     {
@@ -385,6 +385,13 @@
       "source_chain_id": "9000",
       "source_token": "BTC",
       "supported": true
+    },
+    {
+      "amount_bucket": "50to200",
+      "merchant_app_id": "merchant_openrouter",
+      "source_chain_id": "9000",
+      "source_token": "BTC",
+      "supported": false
     },
     {
       "amount_bucket": "lt1",
