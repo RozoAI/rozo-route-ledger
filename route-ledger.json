@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:20:36+00:00",
+  "generated_at": "2026-12-04T03:20:37+00:00",
   "ledger_version": 1,
   "routes": [
     {
@@ -457,7 +457,7 @@
       "merchant_app_id": "merchant_openrouter",
       "source_chain_id": "lightning",
       "source_token": "BTC",
-      "supported": false
+      "supported": true
     },
     {
       "amount_bucket": "1to10",
