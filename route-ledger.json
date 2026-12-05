@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:20:15+00:00",
+  "generated_at": "2026-12-05T15:20:26+00:00",
   "ledger_version": 1,
   "routes": [
     {
@@ -755,7 +755,7 @@
       "recommended": false,
       "source_chain_id": "8453",
       "source_token": "EURC",
-      "success_rate_bucket": ">=95%",
+      "success_rate_bucket": "80-95%",
       "supported": true
     },
     {
