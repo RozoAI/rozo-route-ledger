@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:20:15+00:00",
+  "generated_at": "2026-12-07T20:20:14+00:00",
   "ledger_version": 1,
   "routes": [
     {
@@ -240,11 +240,18 @@
       "amount_bucket": "10to50",
       "last_completed_week": "2026-W50",
       "merchant_app_id": "merchant_openrouter",
-      "recommended": true,
+      "recommended": false,
       "source_chain_id": "56",
       "source_token": "USDT",
-      "success_rate_bucket": ">=95%",
+      "success_rate_bucket": "80-95%",
       "supported": true
+    },
+    {
+      "amount_bucket": "1to10",
+      "merchant_app_id": "merchant_openrouter",
+      "source_chain_id": "56",
+      "source_token": "USDT",
+      "supported": false
     },
     {
       "amount_bucket": "50to200",
