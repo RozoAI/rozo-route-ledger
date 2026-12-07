@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:20:32+00:00",
+  "generated_at": "2026-12-07T07:20:32+00:00",
   "ledger_version": 1,
   "routes": [
     {
@@ -207,7 +207,7 @@
     },
     {
       "amount_bucket": "10to50",
-      "last_completed_week": "2026-W49",
+      "last_completed_week": "2026-W50",
       "merchant_app_id": "merchant_openrouter",
       "recommended": false,
       "source_chain_id": "56",
@@ -238,7 +238,7 @@
     },
     {
       "amount_bucket": "10to50",
-      "last_completed_week": "2026-W49",
+      "last_completed_week": "2026-W50",
       "merchant_app_id": "merchant_openrouter",
       "recommended": true,
       "source_chain_id": "56",
@@ -262,7 +262,7 @@
     },
     {
       "amount_bucket": "10to50",
-      "last_completed_week": "2026-W49",
+      "last_completed_week": "2026-W50",
       "merchant_app_id": "merchant_openrouter",
       "recommended": false,
       "source_chain_id": "8453",
@@ -698,7 +698,7 @@
     },
     {
       "amount_bucket": "1to10",
-      "last_completed_week": "2026-W49",
+      "last_completed_week": "2026-W50",
       "merchant_app_id": "other",
       "recommended": false,
       "source_chain_id": "56",
