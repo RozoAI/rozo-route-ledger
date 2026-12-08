@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:20:16+00:00",
+  "generated_at": "2026-12-08T12:20:25+00:00",
   "ledger_version": 1,
   "routes": [
     {
@@ -460,11 +460,18 @@
       "supported": true
     },
     {
+      "amount_bucket": "10to50",
+      "merchant_app_id": "other",
+      "source_chain_id": "1",
+      "source_token": "USDC",
+      "supported": true
+    },
+    {
       "amount_bucket": "1to10",
       "merchant_app_id": "other",
       "source_chain_id": "1",
       "source_token": "USDC",
-      "supported": false
+      "supported": true
     },
     {
       "amount_bucket": "200to1000",
@@ -485,6 +492,13 @@
       "merchant_app_id": "other",
       "source_chain_id": "1",
       "source_token": "USDC",
+      "supported": false
+    },
+    {
+      "amount_bucket": "1to10",
+      "merchant_app_id": "other",
+      "source_chain_id": "1",
+      "source_token": "USDT",
       "supported": false
     },
     {
@@ -648,11 +662,11 @@
       "supported": false
     },
     {
-      "amount_bucket": "200to1000",
+      "amount_bucket": "1to10",
       "merchant_app_id": "other",
       "source_chain_id": "42161",
       "source_token": "USDC",
-      "supported": true
+      "supported": false
     },
     {
       "amount_bucket": "lt1",
@@ -844,9 +858,12 @@
     },
     {
       "amount_bucket": "lt1",
+      "last_completed_week": "2026-W46",
       "merchant_app_id": "other",
+      "recommended": false,
       "source_chain_id": "8453",
       "source_token": "USDC",
+      "success_rate_bucket": "<80%",
       "supported": true
     },
     {
