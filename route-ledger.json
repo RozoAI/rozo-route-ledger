@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:20:11+00:00",
+  "generated_at": "2026-12-08T03:43:23+00:00",
   "ledger_version": 1,
   "routes": [
     {
@@ -113,13 +113,6 @@
       "source_chain_id": "1500",
       "source_token": "USDC",
       "supported": true
-    },
-    {
-      "amount_bucket": "1to10",
-      "merchant_app_id": "merchant_openrouter",
-      "source_chain_id": "1500",
-      "source_token": "USDC",
-      "supported": false
     },
     {
       "amount_bucket": "200to1000",
