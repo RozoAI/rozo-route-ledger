@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:20:15+00:00",
+  "generated_at": "2026-12-09T18:20:15+00:00",
   "ledger_version": 1,
   "routes": [
     {
@@ -774,7 +774,7 @@
       "merchant_app_id": "other",
       "source_chain_id": "56",
       "source_token": "USDT",
-      "supported": false
+      "supported": true
     },
     {
       "amount_bucket": "1to10",
