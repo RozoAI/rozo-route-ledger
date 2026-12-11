@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:20:22+00:00",
+  "generated_at": "2026-12-11T09:20:18+00:00",
   "ledger_version": 1,
   "routes": [
     {
@@ -641,7 +641,7 @@
     },
     {
       "amount_bucket": "lt1",
-      "last_completed_week": "2026-W48",
+      "last_completed_week": "2026-W50",
       "merchant_app_id": "other",
       "recommended": false,
       "source_chain_id": "1500",
@@ -717,13 +717,6 @@
       "merchant_app_id": "other",
       "source_chain_id": "42220",
       "source_token": "USDC",
-      "supported": false
-    },
-    {
-      "amount_bucket": "1to10",
-      "merchant_app_id": "other",
-      "source_chain_id": "42220",
-      "source_token": "USDT",
       "supported": false
     },
     {
