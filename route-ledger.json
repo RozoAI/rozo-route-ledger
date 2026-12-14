@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:20:10+00:00",
+  "generated_at": "2026-12-14T22:20:14+00:00",
   "ledger_version": 1,
   "routes": [
     {
@@ -200,7 +200,7 @@
     },
     {
       "amount_bucket": "10to50",
-      "last_completed_week": "2026-W50",
+      "last_completed_week": "2026-W51",
       "merchant_app_id": "merchant_openrouter",
       "recommended": false,
       "source_chain_id": "56",
@@ -649,7 +649,7 @@
     },
     {
       "amount_bucket": "1to10",
-      "last_completed_week": "2026-W50",
+      "last_completed_week": "2026-W51",
       "merchant_app_id": "other",
       "recommended": false,
       "source_chain_id": "1500",
