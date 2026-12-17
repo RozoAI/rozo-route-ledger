@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:20:15+00:00",
+  "generated_at": "2026-12-17T00:20:35+00:00",
   "ledger_version": 1,
   "routes": [
     {
@@ -686,7 +686,7 @@
     },
     {
       "amount_bucket": "gte1000",
-      "last_completed_week": "2026-W50",
+      "last_completed_week": "2026-W51",
       "merchant_app_id": "other",
       "recommended": false,
       "source_chain_id": "1500",
