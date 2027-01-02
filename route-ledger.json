@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T15:20:19+00:00",
+  "generated_at": "2027-01-02T16:20:13+00:00",
   "ledger_version": 1,
   "routes": [
     {
@@ -662,7 +662,7 @@
       "recommended": false,
       "source_chain_id": "1500",
       "source_token": "USDC",
-      "success_rate_bucket": "80-95%",
+      "success_rate_bucket": "<80%",
       "supported": true
     },
     {
